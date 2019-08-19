@@ -11,6 +11,7 @@ Our Homework boiled down to the following:
 [Recording](https://drive.google.com/a/recurve.com/file/d/1VvE0i8y--CmfcApAnzxmvSWzYDs4XjAx/view?usp=sharing) from 8/14/2019 meeting
 
 [Slides](https://drive.google.com/open?id=1YO7BHJCGMwjeYN5t3F1jbtNHEb1kvQubYUs1LiLdmSU) from 8/14/2019 Meeting
+[Notes from 8/14/2019 Meeting](https://drive.google.com/a/recurve.com/file/d/1LLPYAsKq9zKxOtMQ3PFVoAPf-TdoLnTv/view?usp=sharing): 
 
 Attendees: 
 * Eliot Crowe - LBNL
