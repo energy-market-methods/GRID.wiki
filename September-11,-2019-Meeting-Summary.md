@@ -8,14 +8,25 @@ Notes: [Notes from 9-11-2019 Working Group Meeting](https://drive.google.com/a/r
 
 Attendees: 
 Justin Kjeldsen
+
 mark wyman
+
 Natalie Kozlowski
+
 Andrew Royal
+
 Kyle Monsees
+
 Eliot Crowe (LBNL)
+
 James Russell
+
 Devan Johnson
+
 Ethan Goldman
+
 Tessa Sanchez
+
 Mindy Guilfoyle
+
 Lia Webster
