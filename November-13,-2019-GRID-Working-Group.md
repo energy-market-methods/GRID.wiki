@@ -15,3 +15,4 @@ The GRID working group met on 11/13/2019 via video conference. One key outcome o
 * Natalie Kozlowski
 * McGee Young
 * Mindy Guilfoyle
+* Carmen Best
